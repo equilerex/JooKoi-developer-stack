@@ -117,10 +117,6 @@ Variables, functions, files: semantic names that say what the thing is or does. 
 - Update it when structure, patterns, or key decisions change. Minimal — decisions and shape, not tutorials.
 - For a deep-dive feature, use a separate linked doc rather than inlining detail into the main one.
 
-## Standing rule — commits
-
-Never run `git commit` or `git push`. The user does all commits themselves — this is the deliberate last human checkpoint before anything lands in a repo, not a formality.
-
 ## Scope
 
 This file: behavior only, applies everywhere. Stack rules, project conventions, and skills belong in that repo's own `AGENTS.md` / lazy-loaded skills, not here.

@@ -29,7 +29,6 @@ Behavior rules live in global `AGENTS.md` (`toolboxes/my-global-setup/.agents/AG
 
 - Never end a turn on "resuming X" / "continuing with Y" as a bare statement — it's neither an action nor a question, and leaves the user unable to respond. Either take the next concrete step in the same turn, or stop and ask a real question.
 
-- User does all git commits themselves. Never commit or offer to.
 - No scope creep — if work branches into a new task, log it as a `parked` item (`jookoi-paper-trail add --status=parked`) or a decision file and report back; don't pursue it inline.
 - Evidence bar for anything opinionated: named practitioner/checkable identity, current docs, or repo-health signals. De facto standards stated as fact. New-but-promising allowed as a labeled exception.
 
