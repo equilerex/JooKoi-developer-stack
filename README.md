@@ -99,7 +99,7 @@ Repo identity = **leaf folder name**, so parallel checkouts under different grou
 
 | | |
 |---|---|
-| [`toolboxes/my-global-setup/`](./toolboxes/my-global-setup/) | → `~/.agents/`. Global `AGENTS.md`, gitignore snippet, portable skills. |
+| [`toolboxes/my-global-setup/`](./toolboxes/my-global-setup/) | `Windows-user-folder/` → the user folder (`~/.agents/`, `~/.claude/`, `~/.gitignore_global`). Global `AGENTS.md`, portable skills, permission grants. |
 | [`toolboxes/angular-toolbox/`](./toolboxes/angular-toolbox/), [`frontend-toolbox/`](./toolboxes/frontend-toolbox/), [`repo-tooling/`](./toolboxes/repo-tooling/) | → skills and scripts for another repo. |
 | [`utility-scripts/`](./utility-scripts/) | Build tooling for *this* repo only. Not shipped. |
 | [`prompts/`](./prompts/) | Reusable ad-hoc prompts. Barely started. |
@@ -110,7 +110,7 @@ Repo identity = **leaf folder name**, so parallel checkouts under different grou
 |---|---|
 | [`toolboxes/`](./toolboxes/README.md) | Pick-and-mix skill sets and personal tools, opened when the work calls for them instead of loaded globally. Includes the `jj` shortcut menu and terminal welcome screen in [`toolboxes/shortcuts/`](./toolboxes/shortcuts/CONTEXT.md). |
 
-Two separate `AGENTS.md` files exist, don't confuse them: the global one (`~/.agents/AGENTS.md`, mirrored in `toolboxes/my-global-setup/.agents/`), this repo's own root [`AGENTS.md`](./AGENTS.md) (rules for developing this repo, not shippable). Root [`CLAUDE.md`](./CLAUDE.md) imports `AGENTS.md` directly (`@AGENTS.md`) because Claude Code does not read `AGENTS.md` natively. A one-line import avoids symlinks (which require developer mode or administrator privileges on Windows) and pre-commit sync tools (which introduce unnecessary dependencies and build steps).
+Two separate `AGENTS.md` files exist, don't confuse them: the global one (`~/.agents/AGENTS.md`, mirrored in `toolboxes/my-global-setup/Windows-user-folder/.agents/`), this repo's own root [`AGENTS.md`](./AGENTS.md) (rules for developing this repo, not shippable). Root [`CLAUDE.md`](./CLAUDE.md) imports `AGENTS.md` directly (`@AGENTS.md`) because Claude Code does not read `AGENTS.md` natively. A one-line import avoids symlinks (which require developer mode or administrator privileges on Windows) and pre-commit sync tools (which introduce unnecessary dependencies and build steps).
 
 **The convention**
 
@@ -118,7 +118,7 @@ Two separate `AGENTS.md` files exist, don't confuse them: the global one (`~/.ag
 |---|---|
 | [`jookoi-paper-trail.md`](./jookoi-paper-trail.md) | Privacy switch, folder layout, pipeline, rules, tooling. Read this. |
 | [`_architecture/plans/archived-plans/2026-08-30-jookoi-paper-trail.md`](./_architecture/plans/archived-plans/2026-08-30-jookoi-paper-trail.md) | Why it's shaped this way, prior art checked, where the build diverged. |
-| [`toolboxes/my-global-setup/.agents/skills/jookoi-paper-trail/`](./toolboxes/my-global-setup/.agents/skills/jookoi-paper-trail/) | The skill that maintains it. |
+| [`toolboxes/my-global-setup/Windows-user-folder/.agents/skills/jookoi-paper-trail/`](./toolboxes/my-global-setup/Windows-user-folder/.agents/skills/jookoi-paper-trail/) | The skill that maintains it. |
 
 **This repo's own paper trail**
 

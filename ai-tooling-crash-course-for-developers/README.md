@@ -42,7 +42,7 @@ One real gap flagged for later: executable/automated convention-drift checking, 
 
 ## Personal harness architecture
 
-Companion to the entry above, build-oriented rather than a vocabulary check — see `topics/personal-harness-ARCHITECTURE.md`. Three components for the harness itself:
+Companion to the entry above, build-oriented rather than a vocabulary check — see `topics/personal-harness-architecture.md`. Three components for the harness itself:
 
 - Deterministic context bundling before model calls.
 - Capability lifecycle management for skills/tools (discover → review → trust → install → scope → activate → update → remove).

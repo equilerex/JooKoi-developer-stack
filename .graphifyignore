@@ -9,4 +9,4 @@ _jookoi-*
 toolboxes/repo-tooling/jookoi-graphify-setup/package-scripts-snippet.json
 _architecture/items.yaml
 _architecture/archive/
-toolboxes/my-global-setup/.agents/skills/jookoi-paper-trail/scripts/vendor/
+toolboxes/my-global-setup/Windows-user-folder/.agents/skills/jookoi-paper-trail/scripts/vendor/

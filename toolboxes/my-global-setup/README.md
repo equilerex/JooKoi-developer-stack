@@ -6,21 +6,24 @@ Literal copy of what belongs under the user's home directory (`~/.agents/`, `~/.
 
 ```
 toolboxes/my-global-setup/
-├── .agents/
-│   ├── AGENTS.md       global behavior ruleset — copy to ~/.agents/AGENTS.md
-│   └── skills/         global skills, copied out with `npm run copy:skill`
-├── .claude/
-│   └── settings.json   portable copy of ~/.claude/settings.json permission grants — copy-source only, not read live by Claude Code
-└── .gitignore          literal file — merge into, or use as, ~/.gitignore
+├── Windows-user-folder/        mirrors the user folder (C:\Users\<name>, ~ in Git Bash)
+│   ├── .agents/
+│   │   ├── AGENTS.md           global behavior ruleset — copy to ~/.agents/AGENTS.md
+│   │   └── skills/             global skills, copied out with `npm run copy:skill`
+│   ├── .claude/
+│   │   └── settings.json       portable copy of ~/.claude/settings.json permission grants — copy-source only, not read live by Claude Code
+│   └── .gitignore_global       literal file — merge into, or use as, ~/.gitignore_global
+├── setup/                      one-off machine setup scripts
+└── trial/                      skills being tried out, not copied out
 ```
 
-`.claude/settings.json` carries `permissions.allow` entries (Bash rules that would otherwise need re-approving per machine) between machines. Not `_jookoi-`-prefixed — that prefix means "private, gitignored," and the whole point of this folder is the opposite: tracked, so it survives across machines. Merge its content into the real `~/.claude/settings.json` by hand; nothing in this repo does it automatically.
+`Windows-user-folder/.claude/settings.json` carries `permissions.allow` entries (Bash rules that would otherwise need re-approving per machine) between machines. Not `_jookoi-`-prefixed — that prefix means "private, gitignored," and the whole point of this folder is the opposite: tracked, so it survives across machines. Merge its content into the real `~/.claude/settings.json` by hand; nothing in this repo does it automatically.
 
 ## To apply on a machine
 
-1. Copy `.agents/` to `~/.agents/`, and merge `.claude/settings.json` into `~/.claude/settings.json` (`cp -r .agents ~/.agents` on the target machine, or the Windows equivalent).
-2. Merge this folder's `.gitignore` lines into `~/.gitignore` (or point `core.excludesFile` straight at a copy of it, if `~/.gitignore` doesn't exist yet).
-3. `git config --global core.excludesFile ~/.gitignore`.
+1. From `Windows-user-folder/`, copy `.agents/` to `~/.agents/`, and merge `.claude/settings.json` into `~/.claude/settings.json` (`cp -r .agents ~/.agents` on the target machine, or the Windows equivalent).
+2. Copy `Windows-user-folder/.gitignore_global` to `~/.gitignore_global`, or merge its lines in if that file already exists.
+3. `git config --global core.excludesFile ~/.gitignore_global`.
 
 All three steps are manual, on purpose — no setup script. If `~/.agents/AGENTS.md` or `~/.claude/settings.json` already exist and diverge, diff by hand and merge; don't blind-overwrite.
 
@@ -52,4 +55,4 @@ The one real gap: `Glob`/`Grep` (ripgrep-backed) skip gitignored paths by defaul
 
 ## To bring hand-edits back
 
-If you edit `~/.agents/AGENTS.md` directly on a machine, copy it back here and commit from `JooKoi-developer-stack` — this folder is the source of truth, not the live `~/.agents/`.
+If you edit `~/.agents/AGENTS.md` directly on a machine, copy it back to `Windows-user-folder/.agents/AGENTS.md` and commit from `JooKoi-developer-stack` — this folder is the source of truth, not the live `~/.agents/`.

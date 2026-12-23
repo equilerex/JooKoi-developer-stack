@@ -17,7 +17,7 @@ items:
     body: |-
       Covers three small doc changes made together:
 
-      - Global `AGENTS.md` (`toolboxes/my-global-setup/.agents/AGENTS.md`) gained a `## Naming` section: semantic names, no cryptic acronyms or shortenings, no vague generic names past a small local scope. Directive-only, kept short on purpose.
+      - Global `AGENTS.md` (`toolboxes/my-global-setup/Windows-user-folder/.agents/AGENTS.md`) gained a `## Naming` section: semantic names, no cryptic acronyms or shortenings, no vague generic names past a small local scope. Directive-only, kept short on purpose.
       - Root `README.md` rewritten for reading fatigue: shorter sentences, tighter tables, no rhetorical padding. Content and links unchanged, about 30% shorter.
       - Root `README.md` gained a "Why this exists" section stating the thesis: AI collapsed the cost of building a personal dev toolkit, so curating one is now every developer's job.
     ts_created: null
@@ -96,7 +96,7 @@ items:
     title: Wire up `jnote`'s missing half
     status: now
     priority: 14000
-    body: 'Wire up `jnote`''s missing half. The tool ships and works, but nothing tells an agent to use it, so it stays empty. Needs an instruction layer written into `toolboxes/my-global-setup/.agents/AGENTS.md` first, then copied out by hand to `~/.agents/AGENTS.md` on this machine (the manual copy-out decision 009 requires), naming the triggers concretely rather than as a vague "log anything useful": subagents spawned without need, a skill or method visibly heavy on tokens, context lost to an avoidable re-read, confusion traceable to a specific instruction, and the positive case that matters most, a prompt fragment that keeps preventing hallucination or drift and should be considered for promotion into a global instruction file. The whole point is telemetry on our own processes that only the running agent can see. Open alongside it: the review path. Entries accumulate in `_architecture/process-improvement/logs.jsonl` with nothing reading them, so it needs a way to surface and triage them (a digest command, a periodic read, something), and a call on whether triaged findings route into the working-set store, into a decision, or straight into an instruction-file edit'
+    body: 'Wire up `jnote`''s missing half. The tool ships and works, but nothing tells an agent to use it, so it stays empty. Needs an instruction layer written into `toolboxes/my-global-setup/Windows-user-folder/.agents/AGENTS.md` first, then copied out by hand to `~/.agents/AGENTS.md` on this machine (the manual copy-out decision 009 requires), naming the triggers concretely rather than as a vague "log anything useful": subagents spawned without need, a skill or method visibly heavy on tokens, context lost to an avoidable re-read, confusion traceable to a specific instruction, and the positive case that matters most, a prompt fragment that keeps preventing hallucination or drift and should be considered for promotion into a global instruction file. The whole point is telemetry on our own processes that only the running agent can see. Open alongside it: the review path. Entries accumulate in `_architecture/process-improvement/logs.jsonl` with nothing reading them, so it needs a way to surface and triage them (a digest command, a periodic read, something), and a call on whether triaged findings route into the working-set store, into a decision, or straight into an instruction-file edit'
     ts_created: null
     ts_started: null
     ts_done: null
@@ -464,7 +464,7 @@ items:
     body: |-
       The owner reported a repeated failure across LLM harnesses: agents say a decision is needed but omit the context or actual question. The old global rule asked for a question and options but did not require the agent to state what was checked, what step is blocked, or whether the answer is needed now.
 
-      Update the tracked `toolboxes/my-global-setup/.agents/AGENTS.md` and the live `~/.agents/AGENTS.md` and `~/.claude/CLAUDE.md` with an actionable-input rule. Verify the same rule appears once in each file and preserve all other content.
+      Update the tracked `toolboxes/my-global-setup/Windows-user-folder/.agents/AGENTS.md` and the live `~/.agents/AGENTS.md` and `~/.claude/CLAUDE.md` with an actionable-input rule. Verify the same rule appears once in each file and preserve all other content.
     ts_created: 2026-09-27T18:03:22Z
     ts_started: 2026-09-27T18:03:22Z
     ts_done: 2026-09-27T18:04:08Z
@@ -473,7 +473,7 @@ items:
     title: Create `jookoi-agents-md-expert` skill
     status: done
     priority: 61000
-    body: Skill for writing, extending and auditing always-loaded instruction files (AGENTS.md / CLAUDE.md, global and repo). Admission test, placement table that redirects non-belonging content (skill, hook, doc, tracker, local file), size target (<200 lines, 500 hard ceiling), LLM-targeted writing rules, lazy vs eager linking. Built from `ai-tooling-crash-course-for-developers/topics/base-instruction-files.md` plus prompting/token-economics docs. Tracked at `toolboxes/my-global-setup/.agents/skills/jookoi-agents-md-expert/`, published to jookoi-ai-market, linked into `~/.agents/skills` and `~/.claude/skills`. Natural tool for t012 Fold agent-instruction-file findings into global `AGENTS.md`.
+    body: Skill for writing, extending and auditing always-loaded instruction files (AGENTS.md / CLAUDE.md, global and repo). Admission test, placement table that redirects non-belonging content (skill, hook, doc, tracker, local file), size target (<200 lines, 500 hard ceiling), LLM-targeted writing rules, lazy vs eager linking. Built from `ai-tooling-crash-course-for-developers/topics/base-instruction-files.md` plus prompting/token-economics docs. Tracked at `toolboxes/my-global-setup/Windows-user-folder/.agents/skills/jookoi-agents-md-expert/`, published to jookoi-ai-market, linked into `~/.agents/skills` and `~/.claude/skills`. Natural tool for t012 Fold agent-instruction-file findings into global `AGENTS.md`.
     ts_created: 2026-10-09T20:18:55Z
     ts_started: 2026-10-09T20:18:55Z
     ts_done: 2026-10-09T20:19:00Z
@@ -487,7 +487,7 @@ items:
 
       Step 15 done 06-11-2026: copy runs b1, b2, b3 and c were run by the assistant through new non-interactive flags on `utility-scripts/copy-skill.js` (`--source`, `--skills`, `--to`, `--yes`; the user asked not to run these by hand). The re-list check (d) found one link left: `~/.claude/skills/skillify`, a junction to an empty folder `~/.agents/skills/skillify` with no `SKILL.md`. Left in place, the user decides. The global `jookoi-directory-opus-skill` junction was removed (the skill is private, stays in `toolboxes/windows-toolbox`, see z6y4 Remove the Directory Opus skill from the public repo history).
 
-      Still open: step 19 (move the plan once the user confirms the check). Copy the tracked `toolboxes/my-global-setup/.agents/AGENTS.md` to the live `~/.agents/AGENTS.md`, by the user.
+      Still open: step 19 (move the plan once the user confirms the check). Copy the tracked `toolboxes/my-global-setup/Windows-user-folder/.agents/AGENTS.md` to the live `~/.agents/AGENTS.md`, by the user.
     ts_created: 2026-10-09T20:47:35Z
     ts_started: 2026-10-09T20:47:35Z
     ts_done: null
@@ -784,3 +784,27 @@ items:
     ts_started: null
     ts_done: null
     ts_touched: 2026-11-08T20:35:09Z
+  wj78:
+    title: Crash course refresh ported from the front page repo, December 2026
+    status: done
+    priority: 84000
+    body: |-
+      21 crash course docs updated to the 2026-12-23 state: models, prices, harnesses, protocols, sandboxing, security incidents, star counts. Edited in `JooKoi-frontpage-to-the-open-web`, then ported here.
+
+      Links to `_architecture/` records were removed from the course docs, because those paths do not exist on the published site. `topic-index.md` keeps its name here. The front page sync script renames it and rewrites the links.
+    ts_created: 2026-12-23T14:49:35Z
+    ts_started: 2026-12-23T14:49:35Z
+    ts_done: 2026-12-23T14:49:40Z
+    ts_touched: 2026-12-23T14:49:40Z
+  v7jd:
+    title: User-folder files moved into my-global-setup/Windows-user-folder
+    status: done
+    priority: 85000
+    body: |-
+      `.agents/`, `.claude/` and the global gitignore (now `.gitignore_global`) moved from `toolboxes/my-global-setup/` into `toolboxes/my-global-setup/Windows-user-folder/`. Paths updated in the live docs, ignore files, open plans and items, and in the `jookoi-ai-market` README. Archived files, `.history/` and the graphify output keep the old paths.
+
+      On a machine that has `_jookoi-skill-locations.json`, its path to the global skills needs the new folder too, `copy:skill` reads it.
+    ts_created: 2026-12-23T20:55:01Z
+    ts_started: 2026-12-23T20:55:01Z
+    ts_done: 2026-12-23T20:55:02Z
+    ts_touched: 2026-12-23T20:55:02Z

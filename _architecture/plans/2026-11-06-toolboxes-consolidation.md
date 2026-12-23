@@ -33,7 +33,7 @@ Session: 06-11-2026 01:30. Status: draft. Second Opus review 06-11-2026: ready w
 
 ## Paths to rewrite
 
-Live references to `my-global-setup/` or `my-repo-setup/`: root `README.md`, `AGENTS.md`, `jookoi-paper-trail.md`, `.gitignore`, `.graphifyignore`, `.agents/skills/README.md`, `_architecture/ARCHITECTURE.md`, `_architecture/stack-distribution.md`, open plans, `_architecture/items.yaml`, `_jookoi-skill-locations.json` (sources and destinations for `copy:skill`), `utility-scripts/` (check `copy-skill.js` and `vault-sync.js`), and the setup scripts' own READMEs. The global `~/.agents/AGENTS.md` mirror note and the paper-trail skill text mention `my-global-setup/.agents/AGENTS.md`; check both. Archived plans and graphify output are not edited.
+Live references to `my-global-setup/` or `my-repo-setup/`: root `README.md`, `AGENTS.md`, `jookoi-paper-trail.md`, `.gitignore`, `.graphifyignore`, `.agents/skills/README.md`, `_architecture/ARCHITECTURE.md`, `_architecture/stack-distribution.md`, open plans, `_architecture/items.yaml`, `_jookoi-skill-locations.json` (sources and destinations for `copy:skill`), `utility-scripts/` (check `copy-skill.js` and `vault-sync.js`), and the setup scripts' own READMEs. The global `~/.agents/AGENTS.md` mirror note and the paper-trail skill text mention `my-global-setup/Windows-user-folder/.agents/AGENTS.md`; check both. Archived plans and graphify output are not edited.
 
 ## Deliverables
 
