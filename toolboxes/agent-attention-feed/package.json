@@ -1,0 +1,6 @@
+{
+  "name": "agent-attention-feed",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" }
+}
